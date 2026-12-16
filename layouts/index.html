@@ -20,7 +20,7 @@
 {{ range . }}
 {{ range .works }}
 {{ partial "publication.html" (dict "context" . "pid" ($scratch.Get "pubcnt")) }}
-{{ $scratch.Add "pubcnt" 1 }}   
+{{ $scratch.Add "pubcnt" 1 }}
 {{ end }}
 {{ end }}
 {{ end }}
@@ -32,7 +32,19 @@
 {{ range . }}
 {{ range .works }}
 {{ partial "publication.html" (dict "context" . "pid" ($scratch.Get "pubcnt")) }}
-{{ $scratch.Add "pubcnt" 1 }}   
+{{ $scratch.Add "pubcnt" 1 }}
+{{ end }}
+{{ end }}
+{{ end }}
+
+
+{{ with .Site.Data.policy_reports }}
+<hr>
+<h2 id="policyreports">Policy Reports</h2>
+{{ range . }}
+{{ range .works }}
+{{ partial "publication.html" (dict "context" . "pid" ($scratch.Get "pubcnt")) }}
+{{ $scratch.Add "pubcnt" 1 }}
 {{ end }}
 {{ end }}
 {{ end }}
@@ -40,23 +52,19 @@
 
 <style>
   .media-list { margin: 0; padding: 0; }
-  .media-item { margin: 0 0 0.75rem 0; }
+  .media-item { margin: 0 0 0.85rem 0; }
 
-  /* Smaller title */
-  .media-title{
+  .media-title {
     margin: 0 0 .15rem 0;
-    font-weight: 500;       /* a bit lighter than bold */
-    font-size: 1.00rem;     /* ↓ smaller */
-    line-height: 1.35;
-  }
-  @media (min-width: 768px){
-    .media-title{ font-size: 0.90rem; }  /* still smaller on desktop */
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.4;
   }
 
   .media-title a { text-decoration: none; }
-  .media-title a:hover { text-decoration: none; }
+  .media-title a:hover { text-decoration: underline; }
 
-  .media-meta { color: #666; font-size: .85rem; }
+  .media-meta { color: #5c6664; font-size: .875rem; }
 </style>
 
 
@@ -77,8 +85,6 @@
   {{ end }}
 </div>
 {{ end }}
-
-
 
 
 {{ with .GetPage "/sections/personal.md" }}

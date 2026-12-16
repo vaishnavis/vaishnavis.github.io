@@ -2,4 +2,8 @@ I’m an applied microeconomist studying household finance and credit markets, c
 
 I hold a PhD in Agricultural and Resource Economics from the [University of California, Berkeley](https://are.berkeley.edu/), was a postdoctoral researcher at [Precision Development](https://precisiondev.org/) (2021–2024), and am currently an independent researcher.
 
-__[Curriculum Vitae](/pdf/VaishnaviSurendra_CV.pdf?v=202612b)__ and __[Resume](/pdf/VaishnaviSurendra_Resume.pdf)__  (Updated December 2026).
+<div class="cv-links">
+  <a class="btn-pill" href="/pdf/VaishnaviSurendra_CV.pdf?v=202612b" target="_blank" rel="noopener">Curriculum Vitae</a>
+  <a class="btn-pill" href="/pdf/VaishnaviSurendra_Resume.pdf?v=202612b" target="_blank" rel="noopener">Resume</a>
+  <span class="cv-updated">Updated December 2026</span>
+</div>

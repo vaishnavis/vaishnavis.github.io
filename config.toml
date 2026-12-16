@@ -7,5 +7,11 @@ defaultContentLanguage = "en"
 
 [params]
     shortbio = "Economist"
-    tagline = "Household Finance | Climate Adaptation | Gender | Technology | Development"
+    tagline = "Household Finance | Climate Adaptation | Gender | AI & Digital Tools | Development"
+    description = "Applied microeconomist studying household finance, climate adaptation, women's economic and digital inclusion, and digital and AI-enabled decision tools."
     logo = "profile-picture.jpg"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

@@ -238,8 +238,8 @@
 body {
   background-color: #fff;
   padding: 50px;
-  font: 14px/1.5 "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color: #727272;
+  font: 15px/1.65 "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #333;
   font-weight: 400; }
 
 h1, h2, h3, h4, h5, h6 {
@@ -284,18 +284,30 @@ h1, h2, h3 {
 h1 {
   font-size: 28px; }
 
+header h1 {
+  color: #005947;
+  font-size: 26px;
+  margin: 0 0 6px; }
+
 h2 {
-  color: #393939; }
+  color: #005947;
+  font-size: 20px;
+  margin: 0 0 14px; }
 
 h3, h4, h5, h6 {
-  color: #494949; }
+  color: #222;
+  line-height: 1.35; }
 
 a {
-  color: #267CB9;
+  color: #00735c;
   text-decoration: none; }
 
 a:hover, a:focus {
-  color: #046; }
+  color: #004d3d;
+  text-decoration: underline; }
+
+header p.contactinfo a:hover, header p.lastcontactinfo a:hover {
+  text-decoration: underline; }
 
 a small {
   font-size: 11px;
@@ -345,6 +357,41 @@ th {
 
 img {
   max-width: 100%; }
+
+img.profile-photo {
+  border-radius: 6px;
+  margin-top: 8px;
+  max-width: 220px;
+  display: block; }
+
+.cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 8px; }
+
+.btn-pill {
+  display: inline-block;
+  padding: 5px 15px;
+  border: 1px solid #00735c;
+  border-radius: 999px;
+  color: #005947;
+  background-color: #f4faf8;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease; }
+
+.btn-pill:hover, .btn-pill:focus {
+  background-color: #005947;
+  color: #fff;
+  text-decoration: none; }
+
+.cv-updated {
+  color: #666;
+  font-size: 13px; }
 
 header {
   width: 270px;
@@ -434,7 +481,11 @@ footer {
     width: auto; }
 
   header {
-    padding-right: 320px; }
+    padding-right: 0;
+    margin-bottom: 24px; }
+
+  img.profile-photo {
+    max-width: 180px; }
 
   section {
     border: 1px solid #e5e5e5;
