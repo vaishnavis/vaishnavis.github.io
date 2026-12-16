@@ -4,6 +4,7 @@ I hold a PhD in Agricultural and Resource Economics from the [University of Cali
 
 <div class="cv-links">
   <a class="btn-pill" href="/pdf/VaishnaviSurendra_CV.pdf?v=202612b" target="_blank" rel="noopener">Curriculum Vitae</a>
+  <span class="cv-sep">and</span>
   <a class="btn-pill" href="/pdf/VaishnaviSurendra_Resume.pdf?v=202612b" target="_blank" rel="noopener">Resume</a>
-  <span class="cv-updated">Updated December 2026</span>
+  <span class="cv-updated">(Updated December 2026)</span>
 </div>
