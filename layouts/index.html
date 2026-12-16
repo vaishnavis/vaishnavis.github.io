@@ -1,0 +1,97 @@
+{{ define "main" -}}
+<h2 id="bio">Bio</h2>
+{{ with .GetPage "/sections/aboutme.md" }}
+{{ .Content }}
+{{ end }}
+
+
+{{ with .GetPage "/sections/contact.md" }}
+<hr>
+<h2 id="contact">Contact</h2>
+{{ .Content }}
+{{ end }}
+
+{{ $scratch := newScratch }}
+{{ $scratch.Set "pubcnt" 0 }}
+
+{{ with .Site.Data.publications }}
+<hr>
+<h2 id="publications">Publications</h2>
+{{ range . }}
+{{ range .works }}
+{{ partial "publication.html" (dict "context" . "pid" ($scratch.Get "pubcnt")) }}
+{{ $scratch.Add "pubcnt" 1 }}   
+{{ end }}
+{{ end }}
+{{ end }}
+
+
+{{ with .Site.Data.working_papers }}
+<hr>
+<h2 id="workingpapers">Working Papers</h2>
+{{ range . }}
+{{ range .works }}
+{{ partial "publication.html" (dict "context" . "pid" ($scratch.Get "pubcnt")) }}
+{{ $scratch.Add "pubcnt" 1 }}   
+{{ end }}
+{{ end }}
+{{ end }}
+
+
+<style>
+  .media-list { margin: 0; padding: 0; }
+  .media-item { margin: 0 0 0.75rem 0; }
+
+  /* Smaller title */
+  .media-title{
+    margin: 0 0 .15rem 0;
+    font-weight: 500;       /* a bit lighter than bold */
+    font-size: 1.00rem;     /* ↓ smaller */
+    line-height: 1.35;
+  }
+  @media (min-width: 768px){
+    .media-title{ font-size: 0.90rem; }  /* still smaller on desktop */
+  }
+
+  .media-title a { text-decoration: none; }
+  .media-title a:hover { text-decoration: none; }
+
+  .media-meta { color: #666; font-size: .85rem; }
+</style>
+
+
+{{ with site.Data.media_and_public_outreach.list.media }}
+<hr>
+<h2 id="media">Research Communication</h2>
+
+<div class="media-list">
+  {{ range . }}
+    <article class="media-item">
+      <h3 class="media-title">
+        {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}
+      </h3>
+      <div class="media-meta">
+        {{- with .kind -}}{{ . }}{{- end -}}{{ if and .kind .venue }}, {{ end }}{{- with .venue -}}{{ . }}{{- end -}}
+      </div>
+    </article>
+  {{ end }}
+</div>
+{{ end }}
+
+
+
+
+{{ with .GetPage "/sections/personal.md" }}
+<hr>
+<h2 id="personal">Personal</h2>
+{{ .Content }}
+{{ end }}
+
+{{ with .GetPage "/sections/other.md" }}
+<hr>
+<h2 id="other"></h2>
+{{ .Content }}
+{{ end }}
+
+{{ .Content }}
+{{- end }}

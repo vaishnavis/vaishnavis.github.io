@@ -1,0 +1,11 @@
+baseURL = "https://www.vaishnavisurendra.com/"
+relativeURLs = true
+title = "Vaishnavi Surendra"
+theme = "academimal"
+sectionPagesMenu = "main"
+defaultContentLanguage = "en"
+
+[params]
+    shortbio = "Economist"
+    tagline = "Household Finance | Climate Adaptation | Gender | Technology | Development"
+    logo = "profile-picture.jpg"

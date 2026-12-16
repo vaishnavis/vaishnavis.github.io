@@ -1,0 +1,30 @@
+media:
+  - kind: "Blog"
+    venue: "Precision Development"
+    title: "Customized Weather Forecasts for Improved Farmer Decision Making"
+    url: "https://precisiondev.org/customized-weather-forecasts-for-improved-farmer-decision-making/"
+
+  - kind: "Blog"
+    venue: "Precision Development"
+    title: "Brewing better weather services for Indian coffee farmers"
+    url: "https://precisiondev.org/weather-services-for-indian-coffee-farmers/"
+
+  - kind: "Blog"
+    venue: "Precision Development"
+    title: "Leveraging Women's Groups to Bridge Gender-Specific Information Gaps in India"
+    url: "https://precisiondev.org/womens-groups-bridge-gender-gaps-in-india/"
+
+  - kind: "Blog"
+    venue: "Ideas for India"
+    title: "Facilitating risk-sharing through self-help groups in Bihar"
+    url: "https://ideasforindia.in/topics/governance/facilitating-risk-sharing-through-self-help-groups-in-bihar.html"
+
+  - kind: "Blog"
+    venue: "Ideas for India"
+    title: "Are moneylenders financial intermediaries?"
+    url: "https://www.ideasforindia.in/topics/money-finance/are-moneylenders-financial-intermediaries.html"
+
+  - kind: "Podcast"
+    venue: "Ideas of India"
+    title: "Moneylenders and Formal Banking"
+    url: "https://www.mercatus.org/ideasofindia/vaishnavi-surendra-moneylenders-and-formal-banking"

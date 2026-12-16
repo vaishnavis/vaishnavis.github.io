@@ -1,0 +1,52 @@
+works:
+
+- title: "The Moneylender as Middleman: Formal Credit Supply and Informal Loans in Rural India"
+  pdflink: "/pdf/Surendra_ML.pdf"
+  book: "Revise & Resubmit at The Review of Financial Studies"
+  links:
+    - url: "https://www.discoursemagazine.com/economics/2020/12/10/ideas-of-india-moneylenders-and-formal-banking/"
+      text: "Ideas of India Podcast"
+    - url: "https://www.ideasforindia.in/topics/money-finance/are-moneylenders-financial-intermediaries.html"
+      text: "Ideas for India Blogpost"
+  abstract: >
+      Most borrowers in developing countries rely on informal lenders. Using exogenous weather-induced credit demand shocks and variation in bank credit supply, this paper shows that informal moneylenders in rural India rely on formal credit to ease lending-capital constraints. Moneylenders borrow more from banks when household credit demand rises, and household borrowing from moneylenders increases more in districts with expanding bank credit supply --- driven by changes in moneylender supply rather than in household demand for credit overall. These results help explain the persistence of informal credit since they indicate that, rather than competing with informal moneylenders, banks effectively collaborate with them.
+
+- title: "Risk Sharing, Commitment Constraints and Self Help Groups"
+  pdflink: "/pdf/RiskSharing_AKMS.pdf"
+  coauthors: "Orazio Attanasio, Anjini Kochar, and Aprajit Mahajan"
+  book: "NBER Working Paper. 31245"
+  links:
+    - url: "http://ideasforindia.in/topics/governance/facilitating-risk-sharing-through-self-help-groups-in-bihar.html"
+      text: "Ideas for India Blogpost"
+  abstract: >
+      Evaluations of group savings and lending programs have largely focused on average impacts, rather than distributional impacts — finding modest effects on long-term economic well-being. In this paper, we exploit the randomized roll-out of a self-help group lending program in rural Bihar, India (Hoffmann et al., 2021) to demonstrate that well-functioning groups facilitate risk-sharing within rural communities. We find no impact of the program on risk-sharing, measured as a reduction in the variance of consumption growth, in the aggregate. However, the program significantly improves risk-sharing in regions where it had greater institutional capacity and was better implemented. Building on our theoretical framework, we provide evidence of a specific channel of impact: program quality and pre-existing scale improve the quality and functioning of groups, which in turn increase the insurance value of the program to communities.
+
+- title: "Weathering Climate Change: How Farmers Learn from Forecast Outcomes"
+  pdflink: "/pdf/Weather_CHS.pdf"
+  coauthors: "Shawn Cole, Tomoko Harigaya"
+  book: "Working Paper"
+  links:
+    - url: "https://www.socialscienceregistry.org/trials/11526"
+      text: "Pre-Registration 1"
+    - url: "https://www.socialscienceregistry.org/trials/14522"
+      text: "Pre-Registration 2"
+  abstract: >
+      Weather-induced agricultural productivity risk reduces farmers’ incomes, and is amplified by climate change. Short-to-medium-range rainfall forecasts (0-to-15 days ahead) can help farmers optimize within-season decisions to mitigate such risk—provided they accurately interpret, trust, and act on the forecasts. Using incentivized lab-in-the-field and real-world experiments with a voice-call weather forecast service, we study how farmers in India update their beliefs following forecasts and forecast outcomes. While farmers have high demand for forecast services, their trust in forecasts decreases after erroneous predictions, with less frequent use after errors. Accuracy in initial interactions mitigates this effect, highlighting the importance of early successes for building longer-term trust in a new technology. Notably, when climate change is made salient, farmers are more likely to use forecasts, and are more tolerant of forecast errors—underscoring the value of forecasts in climate adaptation.
+
+- title: "Customizing Weather Forecasts for Climate Change Adaptation in Rural India"
+  pdflink: "/pdf/ForecastComm_SCH.pdf"
+  coauthors: "Shawn Cole, Tomoko Harigaya"
+  book: "Working Paper"
+  links:
+    - url: "https://www.socialscienceregistry.org/trials/11526"
+      text: "Pre-Registration 1"
+    - url: "https://www.socialscienceregistry.org/trials/14522"
+      text: "Pre-Registration 2"
+  abstract: >
+      Making customized, accurate weather forecasts more accessible to farmers can aid adaptation to climate change. For farmers to make more informed decisions through the agricultural season with the aid of forecasts, forecasts need to be customized to best communicate information relevant for farmers’ decision-making at different times in the year. Relying on lab-in-the-field and real-world experiments in a mobile-phone based weather forecasting service for farmers in South India, this paper identifies how farmers interpret and act on probabilistic information, and how farmers use and respond to forecasts in varying formats.
+
+- title: "Self-Help Groups and Women’s Employment in Rural India"
+  pdflink: "/pdf/Surendra_FLFP.pdf"
+  abstract: >
+      Federal and state governments in India have relied on women’s Self-Help Groups (SHGs) to provide access to low-cost credit and savings with the dual intent of financial inclusion and women’s empowerment. I focus on one such SHG initiative in the state of Bihar, Jeevika, and exploit the randomized roll-out of the program to evaluate its impact on women’s labor supply. I find that the program had mixed effects across caste categories. Women from more privileged households increased their labor supply, while both women and men from disadvantaged households decreased their labor supply. The decline in labor supply among disadvantaged households is driven by reduced participation in agricultural wage labor, and is associated with an increase in agricultural labor wage rates. These results suggest that better access to finance reduces the need to sell labor as a coping mechanism for women from more vulnerable households; while allowing women from privileged households to increase their labor force participation in more ‘suitable’ occupations. ​
+
